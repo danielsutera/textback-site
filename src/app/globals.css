@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --green: #22c55e;
+  --blue: #3b82f6;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
